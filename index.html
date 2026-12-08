@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gourav Sharma | Independent AI Researcher & Software Engineer</title>
+<meta name="description" content="Gourav Sharma is a self-taught engineer and independent builder from India, exploring machine learning, AI agents and evidence-grounded reasoning.">
+<meta property="og:title" content="Gourav Sharma | Independent AI Researcher & Software Engineer">
+<meta property="og:description" content="Building intelligent systems. Exploring the science behind AI.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f6f3;--surface:#fff;--ink:#1d1f23;--mute:#5d626b;--line:#dedcd6;--accent:#2a56b8;--accent-soft:#e6ecf8;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14161a;--surface:#1b1e23;--ink:#e8e9eb;--mute:#9aa0a9;--line:#2c3037;--accent:#7fa2ee;--accent-soft:#1f2a42;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14161a;--surface:#1b1e23;--ink:#e8e9eb;--mute:#9aa0a9;--line:#2c3037;--accent:#7fa2ee;--accent-soft:#1f2a42;color-scheme:dark}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 88px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.serif{font-family:Newsreader,Georgia,"Times New Roman",serif}
+.mono{font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace;font-size:.78rem;color:var(--mute)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:16px;min-height:56px}
+.brand{font-family:Newsreader,Georgia,serif;font-weight:500;font-size:1.1rem;color:var(--ink);text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:18px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{color:var(--mute);text-decoration:none;font-size:.88rem;white-space:nowrap;padding:4px 0;border-bottom:1px solid transparent}
+nav a:hover,nav a.on{color:var(--ink);border-color:var(--accent)}
+#theme{background:none;border:1px solid var(--line);color:var(--ink);width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:1rem;flex:none}
+section{padding:84px 0 0}
+.hero{padding-top:64px}
+.hero .wrap{display:block}
+.open{display:inline-flex;align-items:center;gap:8px;font-size:.85rem;color:var(--mute)}
+.open i{width:8px;height:8px;border-radius:50%;background:#3a9d6b;display:inline-block}
+h1{font:500 clamp(2.6rem,7vw,4.6rem)/1.02 Newsreader,Georgia,serif;letter-spacing:-.02em;margin:18px 0 10px}
+.role{font-size:1.15rem;margin:0 0 6px}
+.tag{font:italic 400 1.3rem/1.4 Newsreader,Georgia,serif;color:var(--accent);margin:0 0 20px}
+.intro{max-width:60ch;color:var(--mute);margin:0 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.btn{display:inline-block;padding:9px 16px;border:1px solid var(--line);border-radius:6px;color:var(--ink);text-decoration:none;font-size:.9rem;background:var(--surface);transition:border-color .2s}
+.btn:hover{border-color:var(--accent)}
+.btn.p{background:var(--accent);border-color:var(--accent);color:#fff}
+:root[data-theme="dark"] .btn.p{color:#0d1423}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn.p{color:#0d1423}}
+.links{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.9rem}
+.portrait{aspect-ratio:4/5;border:1px solid var(--line);border-radius:6px;background:var(--surface);display:grid;place-items:center;font:400 5rem Newsreader,Georgia,serif;color:var(--accent);position:relative}
+.portrait span{position:absolute;bottom:12px;left:14px;font:400 .72rem "IBM Plex Mono",monospace;color:var(--mute)}
+.sh{display:flex;align-items:baseline;gap:14px;border-top:1px solid var(--line);padding-top:18px;margin-bottom:30px}
+.sh h2{font:500 clamp(1.6rem,3.5vw,2.1rem)/1.2 Newsreader,Georgia,serif;margin:0}
+.sh .mono{color:var(--accent)}
+.prose{max-width:66ch}
+.prose p{margin:0 0 1em}
+h3{font:500 1.25rem/1.3 Newsreader,Georgia,serif;margin:0 0 6px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:20px}
+.box h3{font-size:1.05rem}
+.box ul,.tl ul,.pj ul{margin:8px 0 0;padding-left:1.1em;color:var(--mute)}
+.note{margin-top:24px;color:var(--mute);font-size:.92rem;max-width:66ch;border-left:2px solid var(--accent);padding-left:14px}
+.empty{border:1px dashed var(--line);border-radius:6px;padding:18px;color:var(--mute);font-size:.9rem}
+.entry{display:block;padding:10px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+.pj{background:var(--surface);border:1px solid var(--line);border-radius:6px;overflow:hidden;margin-bottom:28px}
+.pj.feat{border-color:var(--accent)}
+.bar{display:flex;gap:6px;align-items:center;padding:10px 16px;border-bottom:1px solid var(--line);background:var(--accent-soft)}
+.bar b{width:9px;height:9px;border-radius:50%;background:var(--line);display:inline-block}
+.bar .mono{margin-left:10px;color:var(--ink)}
+.pb{padding:24px;display:grid;grid-template-columns:1.2fr 1fr;gap:28px}
+.cat{font-size:.85rem;color:var(--accent);margin:0 0 4px}
+.pb h4{font:500 .8rem Inter,sans-serif;margin:16px 0 4px;color:var(--ink)}
+.pb p{margin:0;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+.chips span{font:400 .75rem "IBM Plex Mono",monospace;background:var(--accent-soft);color:var(--ink);padding:3px 8px;border-radius:4px}
+.tl{border-left:1px solid var(--line);margin-left:6px}
+.tl>div{position:relative;padding:0 0 28px 26px}
+.tl>div::before{content:"";position:absolute;left:-5px;top:8px;width:9px;height:9px;border-radius:50%;background:var(--accent)}
+.tl h3{margin-bottom:2px}
+.tl p{margin:6px 0 0;color:var(--mute);max-width:64ch}
+.sk h3{font-size:1rem;margin-bottom:8px}
+.sk p{margin:0;color:var(--mute);font-size:.92rem}
+.ed{display:grid;grid-template-columns:1fr auto;gap:4px 20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.ed p{grid-column:1;margin:0;color:var(--mute);font-size:.92rem}
+.ed .mono{grid-row:1;grid-column:2;text-align:right}
+.gal{display:grid;grid-template-columns:4fr 6fr;gap:16px;margin-top:8px}
+.gal figure{margin:0}
+.gal img{width:100%;height:440px;object-fit:cover;border-radius:6px;display:block;border:1px solid var(--line)}
+.gal figcaption{margin-top:8px}
+.contact{padding-bottom:40px}
+.contact h2{font:500 clamp(2rem,5vw,3rem)/1.1 Newsreader,Georgia,serif;margin:0 0 16px}
+footer{border-top:1px solid var(--line);margin-top:60px;padding:24px 0 40px;color:var(--mute);font-size:.85rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+.js .rv{opacity:0;transform:translateY(8px);transition:opacity .6s,transform .6s}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}}
+@media (max-width:760px){.hero .wrap,.pb,.gal{grid-template-columns:1fr}.portrait{max-width:240px;order:-1}.gal img{height:320px}header .wrap{flex-wrap:wrap;padding-bottom:6px}nav{order:3;width:100%;margin-left:0}.brand{margin-right:auto}.ed{grid-template-columns:1fr}.ed .mono{grid-column:1;grid-row:auto;text-align:left}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="#home">Gourav Sharma</a>
+<nav aria-label="Primary"><a href="#home">Home</a><a href="#about">About</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#background">Background</a><a href="#contact">Contact</a></nav>
+<button id="theme" aria-label="Toggle light and dark theme" title="Toggle theme">◐</button>
+</div></header>
+
+<main>
+<section id="home" class="hero"><div class="wrap">
+<div>
+<span class="open"><i></i>Open to research collaborations and engineering opportunities</span>
+<h1>Gourav Sharma</h1>
+<p class="role">Independent AI Researcher &amp; Software Engineer</p>
+<p class="tag">Building intelligent systems. Exploring the science behind AI.</p>
+<p class="intro">I’m a self-taught engineer and independent builder from India. I’ve independently designed and built software products, from a hyperlocal mobility platform to AI-powered applications. Currently, I’m exploring machine learning, AI systems and the foundations of intelligent agents, with a growing interest in contributing to meaningful AI research.</p>
+<div class="btns"><a class="btn p" href="mailto:gs2604473@gmail.com?subject=Resume%20request">Request résumé</a><a class="btn" href="mailto:gs2604473@gmail.com">Email me</a></div>
+<div class="links"><a href="https://github.com/GouravSharma1916" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/gourav-sharma-572b36322/" rel="noopener">LinkedIn</a><a href="https://x.com/Gouravhere16" rel="noopener">X</a><a href="mailto:gs2604473@gmail.com">gs2604473@gmail.com</a></div>
+</div>
+</div></section>
+
+<section id="about"><div class="wrap">
+<div class="sh rv"><span class="mono">01</span><h2>About</h2></div>
+<div class="prose rv">
+<p>I started building software without a traditional computer science education. I learned programming on my own, and over time that turned into building and launching several products.</p>
+<p>My first major project was Paa, a hyperlocal mobility and parcel delivery platform. I built its backend infrastructure and three Android applications. Later I began exploring AI product development through Blueprint AI and Disino.</p>
+<p>My interest has gradually shifted from using existing models and APIs to understanding how AI systems actually work. I’m studying machine learning systems, AI agents, reinforcement learning and deep learning through public university courses, technical materials and research papers.</p>
+<p>I’m especially curious about reliable AI systems, evidence-grounded reasoning, and how agents can reason about incomplete or conflicting information. The goal is to move beyond building AI applications and become able to investigate technical research problems.</p>
+</div>
+</div></section>
+
+<section id="research"><div class="wrap">
+<div class="sh rv"><span class="mono">02</span><h2>Research Interests</h2></div>
+<div class="cols rv">
+<div class="box"><h3>Machine Learning</h3><ul><li>Deep learning</li><li>Reinforcement learning</li><li>Machine learning systems</li></ul></div>
+<div class="box"><h3>AI Systems</h3><ul><li>Large language models</li><li>AI agents and agentic systems</li><li>Retrieval-augmented generation</li></ul></div>
+<div class="box"><h3>Research Directions</h3><ul><li>Reliable AI systems</li><li>Evidence-grounded reasoning</li><li>Reasoning under incomplete or conflicting information</li><li>Retrieval and information synthesis</li><li>How agents verify and communicate conclusions</li></ul></div>
+</div>
+<p class="note rv">These are interests and current learning directions, not established research contributions.</p>
+
+<div class="sh rv" style="margin-top:64px"><span class="mono">03</span><h2>Research Journey</h2></div>
+<p class="prose serif rv" style="font-size:1.2rem;line-height:1.55;margin-top:0">I’m transitioning from building AI-powered products toward understanding and investigating the underlying systems, algorithms and research questions that make intelligent systems possible.</p>
+<div class="cols rv" style="margin-top:24px">
+<div><h3>Learning</h3><p class="mono" style="margin:0 0 10px">Courses, lectures, textbooks, papers</p><div id="j-learning"></div></div>
+<div><h3>Experiments</h3><p class="mono" style="margin:0 0 10px">Experiments, reproductions, implementations</p><div id="j-experiments"></div></div>
+<div><h3>Research Notes</h3><p class="mono" style="margin:0 0 10px">Write-ups, observations, open questions</p><div id="j-notes"></div></div>
+</div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<div class="sh rv"><span class="mono">04</span><h2>Selected Projects</h2></div>
+
+<article class="pj feat rv">
+<div class="bar"><b></b><b></b><b></b><span class="mono">disino.vercel.app · featured, current</span></div>
+<div class="pb"><div>
+<p class="cat">AI Engineering Intelligence</p><h3>Disino</h3>
+<p>An exploration of how AI can understand the real state of a software project from evidence spread across engineering tools. Information in GitHub, Slack, Notion and project trackers can become outdated, contradictory or disconnected from actual development. Disino investigates how AI systems can examine that information, find inconsistencies and explain project state with supporting evidence.</p>
+<div class="chips"><span>Next.js</span><span>JavaScript</span><span>APIs</span><span>LLM applications</span><span>Integrations</span></div>
+<div class="btns"><a class="btn p" href="https://disino.vercel.app/" rel="noopener">Visit website</a><span class="btn mono" aria-disabled="true">Repository: coming soon</span></div>
+</div><div>
+<h4 style="margin-top:0">My contribution</h4>
+<ul><li>Built an early working prototype</li><li>Explored GitHub, Slack and Notion integrations</li><li>Built the application and API layers</li><li>Created configurable demonstration scenarios</li><li>Explored how agents can spot outdated or conflicting information</li><li>Investigated evidence-grounded reasoning and communicating uncertainty</li><li>Held 200+ conversations with engineers, founders and builders to understand the problem</li></ul>
+<p class="mono" style="margin-top:10px">Those conversations were exploratory validation, not customers or confirmed adoption.</p>
+</div></div></article>
+
+<article class="pj rv">
+<div class="bar"><b></b><b></b><b></b><span class="mono">order-backend · launched, operations stopped</span></div>
+<div class="pb"><div>
+<p class="cat">Founder &amp; Full-Stack Engineering</p><h3>Paa</h3>
+<p>A hyperlocal mobility and parcel delivery platform connecting customers with local delivery captains and ride providers. I built it from the ground up. Paa was launched, then its operations were stopped because of operating-cost constraints. It is a completed entrepreneurial and engineering experience, not a running company.</p>
+<div class="chips"><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>Java</span><span>Kotlin</span><span>Android</span><span>Firebase</span><span>Socket.IO</span><span>Razorpay</span><span>Google Maps</span></div>
+<div class="btns"><a class="btn p" href="https://github.com/GouravSharma1916/order-backend" rel="noopener">View backend on GitHub</a></div>
+</div><div>
+<h4 style="margin-top:0">Backend</h4>
+<ul><li>Node.js and Express.js REST APIs</li><li>MongoDB with Mongoose models</li><li>Automated captain dispatch</li><li>Real-time communication with Socket.IO</li><li>Live location tracking, ride and delivery coordination</li><li>Razorpay, Google Maps and OTP integrations</li></ul>
+<h4>Mobile</h4>
+<ul><li>Customer Android app</li><li>Captain Android app</li><li>Admin app</li></ul>
+</div></div></article>
+
+<article class="pj rv">
+<div class="bar"><b></b><b></b><b></b><span class="mono">blueprint-ai-iota.vercel.app</span></div>
+<div class="pb"><div>
+<p class="cat">AI Product Development</p><h3>Blueprint AI</h3>
+<p>An AI Product Architect that turns early-stage ideas into structured product blueprints through an AI-guided interview.</p>
+<div class="chips"><span>Next.js</span><span>JavaScript</span><span>React</span><span>Ollama</span><span>Gemma</span><span>LLM integrations</span></div>
+<div class="btns"><a class="btn p" href="https://blueprint-ai-iota.vercel.app/" rel="noopener">Visit website</a></div>
+</div><div>
+<h4 style="margin-top:0">My contribution</h4>
+<ul><li>Developed the product discovery workflow</li><li>Built the interview-based interaction</li><li>Built the AI application and API layers</li><li>Implemented structured blueprint generation</li><li>Experimented with local LLMs using Ollama and Gemma</li><li>Developed a Reddit search tool for gathering context</li></ul>
+</div></div></article>
+</div></section>
+
+<section id="experience"><div class="wrap">
+<div class="sh rv"><span class="mono">05</span><h2>Experience</h2></div>
+<div class="tl rv">
+<div><h3>Independent AI Builder, Disino</h3><span class="mono">Current</span><p>Developing an AI engineering-intelligence prototype, exploring evidence-grounded reasoning and studying engineering-team workflows.</p></div>
+<div><h3>Independent AI Builder, Blueprint AI</h3><p>Designed and built an AI-powered product discovery and architecture application.</p></div>
+<div><h3>Founder &amp; Full-Stack Engineer, Paa</h3><span class="mono">Launched; operations since stopped</span><p>Built and launched a hyperlocal ride and parcel delivery platform. Independently developed its backend infrastructure and three Android applications.</p></div>
+</div>
+<h3 class="rv" style="margin:20px 0 16px">Technical skills</h3>
+<div class="cols sk rv">
+<div class="box"><h3>Programming Languages</h3><p>JavaScript, Java, Kotlin, Python, XML</p></div>
+<div class="box"><h3>Backend Engineering</h3><p>Node.js, Express.js, REST APIs, MongoDB, Mongoose</p></div>
+<div class="box"><h3>Mobile Development</h3><p>Android development, native Android, Firebase</p></div>
+<div class="box"><h3>Realtime Systems &amp; Integrations</h3><p>Socket.IO, Google Maps APIs, payment integrations, Postman</p></div>
+<div class="box"><h3>AI Engineering</h3><p>LLM application development, prompt design, Ollama, Gemma, agentic workflows, evidence-grounded reasoning</p></div>
+</div>
+</div></section>
+
+<section id="background"><div class="wrap">
+<div class="sh rv"><span class="mono">06</span><h2>Education, Learning &amp; Background</h2></div>
+<p class="prose rv">My path is non-traditional: I’m a college dropout and a self-taught engineer. I keep learning independently, and the study below is self-directed unless stated otherwise.</p>
+<div class="rv" id="courses">
+<div class="ed"><h3>Stanford Code in Place</h3><span class="mono">Completed</span><p>Introductory computer science program.</p></div>
+<div class="ed"><h3>IIT Madras WSAI: Building a Successful AI Startup</h3><span class="mono">Aug 10–14, 2026</span><p>Completed the workshop, led by <a href="https://www.linkedin.com/in/shankarl/" rel="noopener">Lakshmi Shankar</a>.</p></div>
+<div class="ed"><h3>Harvard CS249r: Machine Learning Systems</h3><span class="mono">Ongoing</span><p>Independent study using publicly available course materials.</p></div>
+<div class="ed"><h3>Stanford CS329Z: Engineering AI Agents</h3><span class="mono">Ongoing</span><p>Independent study using publicly available lectures and course materials.</p></div>
+<div class="ed"><h3>Stanford MS&amp;E 435: Economics of the AI Supercycle</h3><span class="mono">Ongoing</span><p>Independent study of publicly available seminar material.</p></div>
+</div>
+<h3 class="rv" style="margin:40px 0 10px">Currently exploring</h3>
+<div class="chips rv"><span>Machine learning systems</span><span>Reinforcement learning</span><span>Deep learning</span><span>AI agents</span><span>Research papers and reproductions</span></div>
+
+<h3 class="rv" style="margin:48px 0 4px">Workshops &amp; technical community</h3>
+<p class="rv" style="margin:0;color:var(--mute)">Photos from the WSAI workshop at IIT Madras, August 2026.</p>
+<div class="gal rv">
+<figure><img src="assets/wsai-workshop-1.jpg" alt="Two people smiling together after a session at the WSAI workshop" loading="lazy" style="object-position:50% 30%"><figcaption class="mono">WSAI workshop, IIT Madras</figcaption></figure>
+<figure><img src="assets/wsai-workshop-2.jpg" alt="Group selfie of six participants at the WSAI workshop" loading="lazy" style="object-position:50% 40%"><figcaption class="mono">With fellow participants</figcaption></figure>
+</div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+<div class="sh rv"><span class="mono">07</span><h2>Contact</h2></div>
+<div class="rv">
+<h2>Let’s Build Something Meaningful.</h2>
+<p class="prose" style="color:var(--mute)">I’m interested in AI research, engineering collaborations and opportunities to work on challenging technical problems. If you’re working on something interesting, I’d love to connect.</p>
+<div class="btns"><a class="btn p" href="mailto:gs2604473@gmail.com">gs2604473@gmail.com</a></div>
+<div class="links"><a href="https://github.com/GouravSharma1916" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/gourav-sharma-572b36322/" rel="noopener">LinkedIn</a><a href="https://x.com/Gouravhere16" rel="noopener">X</a></div>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Gourav Sharma</span><span>Independent AI researcher &amp; software engineer, India</span></div></footer>
+
+<script>
+document.documentElement.classList.add("js");
+/* Add Research Journey entries here: {title:"...", meta:"...", href:"https://..."} */
+var journey={learning:[],experiments:[],notes:[]};
+var empty={learning:"Nothing listed yet. Courses and papers will appear here as I study them.",experiments:"No experiments yet. Reproductions and implementations will be added here.",notes:"No notes yet. Write-ups and open questions will be added here."};
+Object.keys(journey).forEach(function(k){
+  var el=document.getElementById("j-"+k);if(!el)return;
+  if(!journey[k].length){el.innerHTML='<div class="empty">'+empty[k]+'</div>';return}
+  journey[k].forEach(function(e){
+    var a=document.createElement(e.href?"a":"div");a.className="entry";
+    if(e.href){a.href=e.href;a.rel="noopener"}
+    a.textContent=e.title+(e.meta?" ("+e.meta+")":"");el.appendChild(a);
+  });
+});
+var root=document.documentElement,btn=document.getElementById("theme");
+try{var s=localStorage.getItem("theme");if(s)root.setAttribute("data-theme",s)}catch(e){}
+btn.addEventListener("click",function(){
+  var dark=root.getAttribute("data-theme")?root.getAttribute("data-theme")==="dark":matchMedia("(prefers-color-scheme:dark)").matches;
+  var n=dark?"light":"dark";root.setAttribute("data-theme",n);
+  try{localStorage.setItem("theme",n)}catch(e){}
+});
+document.getElementById("yr").textContent=new Date().getFullYear();
+var links=[].slice.call(document.querySelectorAll("nav a"));
+if("IntersectionObserver" in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.08});
+  document.querySelectorAll(".rv").forEach(function(el){io.observe(el)});
+  var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.classList.toggle("on",l.getAttribute("href")==="#"+e.target.id)})}})},{rootMargin:"-40% 0px -55% 0px"});
+  document.querySelectorAll("main section").forEach(function(s){so.observe(s)});
+}else{document.querySelectorAll(".rv").forEach(function(el){el.classList.add("in")})}
+</script>
+</body>
+</html>
